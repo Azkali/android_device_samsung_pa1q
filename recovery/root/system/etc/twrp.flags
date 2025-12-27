@@ -1,4 +1,10 @@
 # mount point	    fstype		device			device2			flags
+# Logical partitions
+system		/system	ext4							wait,logical,first_stage_mount
+vendor		/vendor	ext4							wait,logical,first_stage_mount
+product	/product	ext4							wait,logical,first_stage_mount
+odm		/odm		ext4							wait,logical,first_stage_mount
+
 # Symlinked partitions
 /system_image		emmc	/dev/block/platform/soc/1d84000.ufshc/by-name/system		flags=backup=0;slotselect;flashimg;display="System Image"
 /vendor_image		emmc	/dev/block/platform/soc/1d84000.ufshc/by-name/vendor		flags=backup=0;slotselect;flashimg;display="Vendor Image"
